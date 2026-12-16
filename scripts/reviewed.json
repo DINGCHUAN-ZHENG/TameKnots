@@ -1,0 +1,23 @@
+{
+  ".gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+  ".github/workflows/verify.yml": "b79918970b5d9954bc1298a3a018458cf68fa96bdc7a58dfacd13330d9e49463",
+  ".gitignore": "71504aa145a3e74057c2f2eb5990c8c27b72084aa4733c2aa4d7d6b6bca1b32a",
+  "CITATION.cff": "32be7f112214266a823eb36b23cbe5d9573670f5733c47b85d51ac44c94afd5b",
+  "LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+  "README.md": "b01758675ef4c94d79b7a3a99757aaec83344c3f9d9635cce81e79e3ab569160",
+  "TameKnots.lean": "346a66026ae0f431b48cc98aa6b4c38f950109fcffccafb98c8d5726263a7e64",
+  "TameKnots/ClosedPolygon.lean": "4b100f4b87a3437d1f7b3b4b5c03580a0abe3be1044b9584cfb34293d1684a0a",
+  "TameKnots/Corner.lean": "7f3ce26b2b2bb2e0dde54a506ec0d2c7efe8044e9f77958fc5c1da22a7129eaf",
+  "TameKnots/Cutoff.lean": "670752b9c4b1633d2acd142c749c83f386d36ae20d21060e8fd4dc6710c535fc",
+  "TameKnots/Polygonal.lean": "5675e90ba0723e35e9f1c5af50e71d4642a87c4665237663d25981f4d478d2f0",
+  "TameKnots/SmoothTube.lean": "37788e06f1e1445a21f7a2acd36c68589f9652dbf0c5edb7c019e88a97192db4",
+  "TameKnots/Smoothing.lean": "f439862b03bc8c155c50e8adc01f92c408b8274b5ea15e3c6fe25d3f03562187",
+  "TameKnots/Tame.lean": "bd4a1b2bfae81dbd730f44f08d078bf0a6615432690658ef438ce33d581e2bda",
+  "TameKnots/UniformTube.lean": "e8e9a81ce4e140ddd72d83c60977865c0b1ee6b1e2728aac703215485c8d79d6",
+  "lake-manifest.json": "ef9b2f21fd1a94d956c550c952e574e40d605ff9fd6abe9e6cbb77a543d58b1b",
+  "lakefile.toml": "6c8a19c3903fcf248e26a4d33f17eb467de5923d57035572fc2f70312bf88820",
+  "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+  "scripts/Inspect.lean.in": "36e80ae9b2831ac6eebb43d43644d8c039de8957d7e91650797135a9df3fe27f",
+  "scripts/audit.py": "1061e3028f048a09071ea6890667a34456a06f0b1652781a17f4f780ecc20798",
+  "scripts/declarations.json": "adde93ae6673557c207e061f17df0162eccfc33772eeeba08271c7765c63d410"
+}
